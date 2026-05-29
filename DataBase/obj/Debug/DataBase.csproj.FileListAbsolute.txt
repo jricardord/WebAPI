@@ -1,0 +1,9 @@
+C:\tmp\net 4.8.1\WebAPI\DataBase\bin\Debug\DataBase.dll
+C:\tmp\net 4.8.1\WebAPI\DataBase\bin\Debug\DataBase.pdb
+C:\tmp\net 4.8.1\WebAPI\DataBase\obj\Debug\DataBase.csproj.AssemblyReference.cache
+C:\tmp\net 4.8.1\WebAPI\DataBase\obj\Debug\DataBase.csproj.CoreCompileInputs.cache
+C:\tmp\net 4.8.1\WebAPI\DataBase\obj\Debug\DataBase.dll
+C:\tmp\net 4.8.1\WebAPI\DataBase\obj\Debug\DataBase.pdb
+C:\tmp\net 4.8.1\WebAPI\DataBase\bin\Debug\Entities.dll
+C:\tmp\net 4.8.1\WebAPI\DataBase\bin\Debug\Entities.pdb
+C:\tmp\net 4.8.1\WebAPI\DataBase\obj\Debug\DataBase.csproj.Up2Date
